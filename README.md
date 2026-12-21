@@ -1,7 +1,7 @@
 ### Mike Savchenko
 
-![Android Developer](https://img.shields.io/badge/Android%20Developer-2563EB?style=flat-square&logo=android&logoColor=white)
-![ML Engineer](https://img.shields.io/badge/ML%20Engineer-2563EB?style=flat-square)
+![Android Developer](https://img.shields.io/badge/Android%20Developer-087F5B?style=flat-square&logo=android&logoColor=white)
+![ML Engineer](https://img.shields.io/badge/ML%20Engineer-7C3AED?style=flat-square)
 [![Founder & CEO of Mirutex](https://img.shields.io/badge/Founder%20%26%20CEO%20of%20Mirutex-2563EB?style=flat-square)](https://mirutex.ru/)
 
 I’m based in Rostov-on-Don. I build Android apps in Kotlin, including a city guide for Rostov and an offline travel app for the Don region.
