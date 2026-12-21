@@ -1,50 +1,20 @@
-<h1 align="center">Hey, I'm Mike 👋</h1>
-<h3 align="center">Software Engineer • Android Developer</h3>
+![A phone prototype on a graphite workbench etched with map contours](assets/profile-cover.jpg)
 
-<p align="center">
-  I build mobile applications, backend systems and software products.
-</p>
+# Mike Savchenko
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Android-Kotlin-3DDC84?style=flat-square&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/Backend-Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/Focus-Software%20Architecture-2563EB?style=flat-square" />
-</p>
+**Android developer & ML engineer** · Rostov-on-Don
 
----
+I lead MiruS and build Android apps in Kotlin. I also work on OCR for engineering drawings and tools that run language models locally.
 
-## About Me
+## Android
 
-- 📱 Mainly focused on **Android development**
-- ⚙️ Interested in **backend engineering and software architecture**
-- 🔐 Exploring **security, encryption and privacy-first systems**
-- 🧠 Experimenting with **AI/ML and local language models**
-- 🚀 Building personal projects and participating in hackathons
-- 📦 Interested in creating software for real-world users
-- 🌍 Rostov-on-Don, Russia
+- **[My Rostov](https://github.com/mirutex/rostov-app)** brings city maps, local news and services into one app for Rostov-on-Don. [RuStore](https://www.rustore.ru/catalog/app/ru.mirus.rostovondon)
+- **[DonTour](https://github.com/mirutex/dontour)** is a travel guide for the Rostov region with offline maps and route suggestions. [RuStore](https://www.rustore.ru/catalog/app/ru.dontour)
 
----
+## Applied ML & simulation
 
-## Tech & Tools
+- **[Mirutex Intake](https://github.com/mikexsav/mirutex-intake)** checks a drawing against its specification and shows exactly where each value came from in the PDF or DOCX.
+- **[Docs Checkup](https://github.com/mikexsav/docs_checkup)** uses a local Ollama model to review documents.
+- **[VeMOtex](https://github.com/mikexsav/vemotex)** runs warehouse robot routes in simulation. The Android client lets operators review completed runs.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,java,cpp,go,python,swift,js,androidstudio,gradle,ktor,firebase,git,github,vscode,figma" />
-</p>
-
----
-
-## Interests
-
-`Android` · `Kotlin` · `Backend` · `System Design` · `Security` · `AI/ML` · `Local LLMs` · `Open Source`
-
----
-
-## Approach
-
-> I focus on building software that is clear, reliable and complete — not just code that works.
-
----
-
-<p align="center">
-  <b>Build. Learn. Improve.</b>
-</p>
+[YouTube](https://www.youtube.com/@mirutex) · [Telegram](https://t.me/mirusmeta)
